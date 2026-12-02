@@ -1,0 +1,537 @@
+{
+  "_doc": "Actual asset files produced by tools/pixel-art/build.js. raw = 1x originals in art/raw (never overwritten by hand), file = processed ×2 sheet loaded by Phaser. Frames are laid out horizontally.",
+  "generator": "tools/pixel-art (procedural pixel art, Node.js, no external services)",
+  "scale": 2,
+  "generatedAt": "2026-12-02",
+  "assets": [
+    {
+      "id": "tower_lantern",
+      "category": "tower",
+      "file": "public/assets/sprites/towers/lantern.png",
+      "raw": [
+        "art/raw/tower_lantern_f0.png",
+        "art/raw/tower_lantern_f1.png",
+        "art/raw/tower_lantern_f2.png"
+      ],
+      "sourceFrameSize": [
+        24,
+        28
+      ],
+      "displayFrameSize": [
+        48,
+        56
+      ],
+      "frames": 3,
+      "load": "spritesheet",
+      "status": "done",
+      "note": "frame index = tower level - 1",
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "tower_firecracker",
+      "category": "tower",
+      "file": "public/assets/sprites/towers/firecracker.png",
+      "raw": [
+        "art/raw/tower_firecracker_f0.png",
+        "art/raw/tower_firecracker_f1.png",
+        "art/raw/tower_firecracker_f2.png"
+      ],
+      "sourceFrameSize": [
+        24,
+        28
+      ],
+      "displayFrameSize": [
+        48,
+        56
+      ],
+      "frames": 3,
+      "load": "spritesheet",
+      "status": "done",
+      "note": "frame index = tower level - 1",
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "tower_gong",
+      "category": "tower",
+      "file": "public/assets/sprites/towers/gong.png",
+      "raw": [
+        "art/raw/tower_gong_f0.png",
+        "art/raw/tower_gong_f1.png",
+        "art/raw/tower_gong_f2.png"
+      ],
+      "sourceFrameSize": [
+        24,
+        28
+      ],
+      "displayFrameSize": [
+        48,
+        56
+      ],
+      "frames": 3,
+      "load": "spritesheet",
+      "status": "done",
+      "note": "frame index = tower level - 1",
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "tower_sky",
+      "category": "tower",
+      "file": "public/assets/sprites/towers/sky.png",
+      "raw": [
+        "art/raw/tower_sky_f0.png",
+        "art/raw/tower_sky_f1.png",
+        "art/raw/tower_sky_f2.png"
+      ],
+      "sourceFrameSize": [
+        24,
+        28
+      ],
+      "displayFrameSize": [
+        48,
+        56
+      ],
+      "frames": 3,
+      "load": "spritesheet",
+      "status": "done",
+      "note": "frame index = tower level - 1",
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "enemy_wisp",
+      "category": "enemy",
+      "file": "public/assets/enemies/wisp.png",
+      "raw": [
+        "art/raw/enemy_wisp_f0.png",
+        "art/raw/enemy_wisp_f1.png"
+      ],
+      "sourceFrameSize": [
+        16,
+        16
+      ],
+      "displayFrameSize": [
+        32,
+        32
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 4,
+        "loop": true
+      },
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "enemy_fox",
+      "category": "enemy",
+      "file": "public/assets/enemies/fox.png",
+      "raw": [
+        "art/raw/enemy_fox_f0.png",
+        "art/raw/enemy_fox_f1.png"
+      ],
+      "sourceFrameSize": [
+        16,
+        16
+      ],
+      "displayFrameSize": [
+        32,
+        32
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 8,
+        "loop": true
+      },
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "enemy_husk",
+      "category": "enemy",
+      "file": "public/assets/enemies/husk.png",
+      "raw": [
+        "art/raw/enemy_husk_f0.png",
+        "art/raw/enemy_husk_f1.png"
+      ],
+      "sourceFrameSize": [
+        20,
+        20
+      ],
+      "displayFrameSize": [
+        40,
+        40
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 3,
+        "loop": true
+      },
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "enemy_moth",
+      "category": "enemy",
+      "file": "public/assets/enemies/moth.png",
+      "raw": [
+        "art/raw/enemy_moth_f0.png",
+        "art/raw/enemy_moth_f1.png"
+      ],
+      "sourceFrameSize": [
+        16,
+        16
+      ],
+      "displayFrameSize": [
+        32,
+        32
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 8,
+        "loop": true
+      },
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "boss_serpent",
+      "category": "boss",
+      "file": "public/assets/bosses/serpent.png",
+      "raw": [
+        "art/raw/boss_serpent_f0.png",
+        "art/raw/boss_serpent_f1.png"
+      ],
+      "sourceFrameSize": [
+        44,
+        30
+      ],
+      "displayFrameSize": [
+        88,
+        60
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 3,
+        "loop": true
+      },
+      "usedIn": "GameScene"
+    },
+    {
+      "id": "lamp",
+      "category": "objective",
+      "file": "public/assets/sprites/lamp.png",
+      "raw": [
+        "art/raw/lamp_f0.png",
+        "art/raw/lamp_f1.png"
+      ],
+      "sourceFrameSize": [
+        20,
+        30
+      ],
+      "displayFrameSize": [
+        40,
+        60
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 5,
+        "loop": true
+      },
+      "usedIn": "GameScene, MenuScene"
+    },
+    {
+      "id": "proj_ember",
+      "category": "projectile",
+      "file": "public/assets/sprites/projectiles/ember.png",
+      "raw": [
+        "art/raw/proj_ember.png"
+      ],
+      "sourceFrameSize": [
+        8,
+        8
+      ],
+      "displayFrameSize": [
+        16,
+        16
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done",
+      "usedIn": "lantern tower"
+    },
+    {
+      "id": "proj_cracker",
+      "category": "projectile",
+      "file": "public/assets/sprites/projectiles/cracker.png",
+      "raw": [
+        "art/raw/proj_cracker.png"
+      ],
+      "sourceFrameSize": [
+        8,
+        8
+      ],
+      "displayFrameSize": [
+        16,
+        16
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done",
+      "usedIn": "firecracker tower"
+    },
+    {
+      "id": "proj_sky",
+      "category": "projectile",
+      "file": "public/assets/sprites/projectiles/sky.png",
+      "raw": [
+        "art/raw/proj_sky.png"
+      ],
+      "sourceFrameSize": [
+        10,
+        12
+      ],
+      "displayFrameSize": [
+        20,
+        24
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done",
+      "usedIn": "sky lantern tower"
+    },
+    {
+      "id": "vfx_explosion",
+      "category": "vfx",
+      "file": "public/assets/vfx/explosion.png",
+      "raw": [
+        "art/raw/vfx_explosion_f0.png",
+        "art/raw/vfx_explosion_f1.png",
+        "art/raw/vfx_explosion_f2.png",
+        "art/raw/vfx_explosion_f3.png",
+        "art/raw/vfx_explosion_f4.png",
+        "art/raw/vfx_explosion_f5.png"
+      ],
+      "sourceFrameSize": [
+        24,
+        24
+      ],
+      "displayFrameSize": [
+        48,
+        48
+      ],
+      "frames": 6,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 18,
+        "loop": false
+      }
+    },
+    {
+      "id": "vfx_spark",
+      "category": "vfx",
+      "file": "public/assets/vfx/spark.png",
+      "raw": [
+        "art/raw/vfx_spark_f0.png",
+        "art/raw/vfx_spark_f1.png",
+        "art/raw/vfx_spark_f2.png",
+        "art/raw/vfx_spark_f3.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 4,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 20,
+        "loop": false
+      }
+    },
+    {
+      "id": "vfx_puff",
+      "category": "vfx",
+      "file": "public/assets/vfx/puff.png",
+      "raw": [
+        "art/raw/vfx_puff_f0.png",
+        "art/raw/vfx_puff_f1.png",
+        "art/raw/vfx_puff_f2.png",
+        "art/raw/vfx_puff_f3.png",
+        "art/raw/vfx_puff_f4.png"
+      ],
+      "sourceFrameSize": [
+        16,
+        16
+      ],
+      "displayFrameSize": [
+        32,
+        32
+      ],
+      "frames": 5,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 14,
+        "loop": false
+      }
+    },
+    {
+      "id": "vfx_firework",
+      "category": "vfx",
+      "file": "public/assets/vfx/firework.png",
+      "raw": [
+        "art/raw/vfx_firework_f0.png",
+        "art/raw/vfx_firework_f1.png",
+        "art/raw/vfx_firework_f2.png",
+        "art/raw/vfx_firework_f3.png",
+        "art/raw/vfx_firework_f4.png",
+        "art/raw/vfx_firework_f5.png",
+        "art/raw/vfx_firework_f6.png"
+      ],
+      "sourceFrameSize": [
+        40,
+        40
+      ],
+      "displayFrameSize": [
+        80,
+        80
+      ],
+      "frames": 7,
+      "load": "spritesheet",
+      "status": "done",
+      "anim": {
+        "fps": 16,
+        "loop": false
+      }
+    },
+    {
+      "id": "icon_coin",
+      "category": "ui",
+      "file": "public/assets/ui/coin.png",
+      "raw": [
+        "art/raw/icon_coin.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done"
+    },
+    {
+      "id": "icon_lamp",
+      "category": "ui",
+      "file": "public/assets/ui/lamp-icon.png",
+      "raw": [
+        "art/raw/icon_lamp.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done"
+    },
+    {
+      "id": "icon_bell",
+      "category": "ui",
+      "file": "public/assets/ui/bell.png",
+      "raw": [
+        "art/raw/icon_bell.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done"
+    },
+    {
+      "id": "icon_firework",
+      "category": "ui",
+      "file": "public/assets/ui/firework.png",
+      "raw": [
+        "art/raw/icon_firework.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done"
+    },
+    {
+      "id": "icon_star",
+      "category": "ui",
+      "file": "public/assets/ui/star.png",
+      "raw": [
+        "art/raw/icon_star_f0.png",
+        "art/raw/icon_star_f1.png"
+      ],
+      "sourceFrameSize": [
+        12,
+        12
+      ],
+      "displayFrameSize": [
+        24,
+        24
+      ],
+      "frames": 2,
+      "load": "spritesheet",
+      "status": "done",
+      "note": "frame 0 = filled, frame 1 = empty"
+    },
+    {
+      "id": "bg_map",
+      "category": "background",
+      "file": "public/assets/backgrounds/map.png",
+      "raw": [
+        "art/raw/map_old_town.png"
+      ],
+      "sourceFrameSize": [
+        480,
+        288
+      ],
+      "displayFrameSize": [
+        960,
+        576
+      ],
+      "frames": 1,
+      "load": "image",
+      "status": "done",
+      "note": "baked from config/level.json (path, temple, decor)"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "project": "守燈人 Lantern Keeper",
+  "gameType": "2D top-down tower defense",
+  "initialScope": "Single map, 10 waves, 4 towers x 3 levels, 4 enemies + 1 boss, 2 skills, desktop browser MVP",
+  "currentStep": "STEP 13",
+  "currentQuestion": null,
+  "status": "completed_with_limitations",
+  "completedSteps": ["STEP 00", "STEP 01", "STEP 02", "STEP 03", "STEP 04", "STEP 05", "STEP 06", "STEP 07", "STEP 08", "STEP 09", "STEP 10", "STEP 11", "STEP 12", "STEP 13"],
+  "answers": {
+    "gameType": "塔防（開發者選擇）",
+    "theme": "由開發者授權 AI 決定 → 採用推薦：臺灣風舊城夜市、守護廟口長明燈",
+    "nodeInstall": "開發者同意安裝 Node.js LTS",
+    "controls": "開發者回饋：鍵盤操作簡單一點，和 4399 那種操作就可以 → 全滑鼠操作",
+    "artStyle": "採用推薦：復古像素藝術",
+    "difficultyDirection": "採用推薦：平衡、具有挑戰"
+  },
+  "pendingApprovals": ["開發者真人遊玩一整局後的主觀回饋（PLAYTEST.md §7）"],
+  "approvedDocuments": ["GDD.md", "ART_BIBLE.md", "CONCEPT_PROMPT.md", "IMAGE_GENERATION.md", "VFX_DESIGN.md", "GAME_BALANCE.md", "WORKFLOW.md", "docs/GAME_PROPOSAL.md"],
+  "generatedAssets": {
+    "count": 23,
+    "manifest": "config/asset-manifest.json",
+    "raw": "art/raw/",
+    "processed": "public/assets/",
+    "references": ["references/concept.png", "references/player_master.png", "references/enemy_master.png"]
+  },
+  "testResults": {
+    "devServer": "pass",
+    "productionBuild": "pass",
+    "consoleErrors": 0,
+    "botBalance": { "easy": "win 20/20", "normal": "win 19/20", "hard": "lose at wave 10 (boss)" },
+    "realMouseInput": "build, upgrade popup, replay button verified"
+  },
+  "blockers": [],
+  "deferredTasks": ["第二張地圖", "塔的分支進化", "無盡模式與排行榜", "手機觸控"],
+  "knownLimitations": [
+    "Skills in game-skills.txt are Codex skills and were not installed; equivalent capabilities implemented in-project (SKILLS_REGISTRY.md)",
+    "No ImageGen available; art is procedural pixel art from tools/pixel-art",
+    "Desktop browsers only"
+  ]
+}

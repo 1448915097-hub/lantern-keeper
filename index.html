@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="守燈人 Lantern Keeper：在舊城夜市擺設燈籠、鞭炮、銅鑼與天燈，守住廟口的長明燈直到天亮。Phaser 塔防遊戲。" />
+    <title>守燈人 Lantern Keeper</title>
+    <link rel="icon" href="/assets/ui/lamp-icon.png" />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="intro">
+        <p class="eyebrow">TOWER DEFENSE ／ 舊城廟口・最後一夜</p>
+        <h1>守燈人 <span>Lantern Keeper</span></h1>
+        <p class="lead">夜霧吞沒了舊城，只剩廟口的長明燈還亮著。擺設燈籠、鞭炮、銅鑼與天燈，撐過十波夜襲，直到天亮。</p>
+      </header>
+      <div id="game" aria-label="守燈人遊戲畫面"></div>
+      <section class="help" aria-label="操作說明">
+        <div>
+          <h2>操作（只要滑鼠）</h2>
+          <ul>
+            <li>點右側的塔，再點地圖上的<b>綠色空地</b>就蓋好了</li>
+            <li>點已蓋好的塔，旁邊會出現「升級」「販售」按鈕</li>
+            <li>點「開始第 N 波」放敵人進來；場上還有敵人時提早召喚有獎勵</li>
+            <li>技能：點「煙火」再點地圖施放；點「晨鐘」全場定身</li>
+            <li>右下角可切換倍速、暫停、音效；右鍵可取消選擇</li>
+          </ul>
+        </div>
+        <div>
+          <h2>小提示</h2>
+          <ul>
+            <li>夜蛾會飛：只有燈籠哨、天燈塔與煙火打得到。</li>
+            <li>石甲傀有護甲：用高傷害的天燈塔或鞭炮攤處理。</li>
+            <li>銅鑼台的緩速搭配鞭炮攤，彎道效果最好。</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

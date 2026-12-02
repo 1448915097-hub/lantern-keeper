@@ -1,0 +1,438 @@
+{
+  "_doc": "Project-defined balance data for Lantern Keeper. Read by src/data/config.js. Units: speed = pixels/second (1 tile = 48 px), time = milliseconds, range/radius = pixels, damage = HP removed, ratio/chance = 0..1. See GAME_BALANCE.md.",
+  "version": 1,
+  "tileSize": 48,
+  "player": {
+    "lampHp": 20,
+    "sellRatio": 0.7,
+    "earlyCallBonus": 25,
+    "waveClearBase": 30,
+    "waveClearPerWave": 10
+  },
+  "difficulty": {
+    "easy": {
+      "label": "簡單",
+      "startCoins": 260,
+      "enemyHpMul": 0.75
+    },
+    "normal": {
+      "label": "普通",
+      "startCoins": 220,
+      "enemyHpMul": 1
+    },
+    "hard": {
+      "label": "困難",
+      "startCoins": 190,
+      "enemyHpMul": 1.3
+    }
+  },
+  "hpGrowthPerWave": 0.17,
+  "towers": {
+    "lantern": {
+      "name": "燈籠哨",
+      "desc": "高攻速單體，可對空",
+      "cost": 60,
+      "hitsAir": true,
+      "targeting": "first",
+      "levels": [
+        {
+          "damage": 9,
+          "fireRateMs": 520,
+          "range": 130,
+          "projectileSpeed": 520,
+          "shots": 1
+        },
+        {
+          "upgradeCost": 70,
+          "damage": 15,
+          "fireRateMs": 440,
+          "range": 142,
+          "projectileSpeed": 560,
+          "shots": 1
+        },
+        {
+          "upgradeCost": 110,
+          "damage": 22,
+          "fireRateMs": 380,
+          "range": 156,
+          "projectileSpeed": 600,
+          "shots": 2
+        }
+      ]
+    },
+    "firecracker": {
+      "name": "鞭炮攤",
+      "desc": "落地範圍爆炸，僅對地",
+      "cost": 90,
+      "hitsAir": false,
+      "targeting": "first",
+      "levels": [
+        {
+          "damage": 18,
+          "fireRateMs": 1500,
+          "range": 122,
+          "splashRadius": 44,
+          "projectileSpeed": 300,
+          "clusterBlasts": 0
+        },
+        {
+          "upgradeCost": 90,
+          "damage": 30,
+          "fireRateMs": 1350,
+          "range": 130,
+          "splashRadius": 52,
+          "projectileSpeed": 320,
+          "clusterBlasts": 0
+        },
+        {
+          "upgradeCost": 140,
+          "damage": 44,
+          "fireRateMs": 1200,
+          "range": 138,
+          "splashRadius": 60,
+          "projectileSpeed": 340,
+          "clusterBlasts": 2
+        }
+      ]
+    },
+    "gong": {
+      "name": "銅鑼台",
+      "desc": "範圍震波＋緩速，僅對地",
+      "cost": 80,
+      "hitsAir": false,
+      "targeting": "area",
+      "levels": [
+        {
+          "damage": 6,
+          "fireRateMs": 1700,
+          "range": 100,
+          "slow": 0.35,
+          "slowMs": 1400
+        },
+        {
+          "upgradeCost": 80,
+          "damage": 10,
+          "fireRateMs": 1550,
+          "range": 110,
+          "slow": 0.45,
+          "slowMs": 1700
+        },
+        {
+          "upgradeCost": 120,
+          "damage": 16,
+          "fireRateMs": 1400,
+          "range": 120,
+          "slow": 0.55,
+          "slowMs": 2000
+        }
+      ]
+    },
+    "sky": {
+      "name": "天燈塔",
+      "desc": "長射程狙擊，可對空",
+      "cost": 140,
+      "hitsAir": true,
+      "targeting": "strongest",
+      "levels": [
+        {
+          "damage": 60,
+          "fireRateMs": 2200,
+          "range": 230,
+          "projectileSpeed": 320
+        },
+        {
+          "upgradeCost": 130,
+          "damage": 105,
+          "fireRateMs": 2000,
+          "range": 245,
+          "projectileSpeed": 340
+        },
+        {
+          "upgradeCost": 190,
+          "damage": 170,
+          "fireRateMs": 1800,
+          "range": 260,
+          "projectileSpeed": 360
+        }
+      ]
+    }
+  },
+  "enemies": {
+    "wisp": {
+      "name": "霧魅",
+      "hp": 34,
+      "speed": 58,
+      "armor": 0,
+      "flying": false,
+      "reward": 6,
+      "lampDamage": 1,
+      "score": 10
+    },
+    "fox": {
+      "name": "狐火",
+      "hp": 24,
+      "speed": 110,
+      "armor": 0,
+      "flying": false,
+      "reward": 7,
+      "lampDamage": 1,
+      "score": 12
+    },
+    "husk": {
+      "name": "石甲傀",
+      "hp": 150,
+      "speed": 36,
+      "armor": 5,
+      "flying": false,
+      "reward": 16,
+      "lampDamage": 2,
+      "score": 30
+    },
+    "moth": {
+      "name": "夜蛾",
+      "hp": 40,
+      "speed": 72,
+      "armor": 0,
+      "flying": true,
+      "reward": 9,
+      "lampDamage": 1,
+      "score": 15
+    },
+    "boss": {
+      "name": "霧魘大蛇",
+      "hp": 3900,
+      "speed": 26,
+      "armor": 6,
+      "flying": false,
+      "reward": 300,
+      "lampDamage": 10,
+      "score": 1000,
+      "summonType": "wisp",
+      "summonCount": 2,
+      "summonEveryMs": 5000,
+      "enrageAtHpRatio": 0.5,
+      "enrageSpeedMul": 1.5,
+      "enrageSummonEveryMs": 3000
+    }
+  },
+  "skills": {
+    "firework": {
+      "name": "煙火",
+      "damage": 120,
+      "radius": 80,
+      "cooldownMs": 25000,
+      "hitsAir": true,
+      "desc": "點地圖施放範圍爆炸"
+    },
+    "bell": {
+      "name": "晨鐘",
+      "freezeMs": 2500,
+      "cooldownMs": 45000,
+      "desc": "全場敵人定身"
+    }
+  },
+  "waves": [
+    {
+      "groups": [
+        {
+          "type": "wisp",
+          "count": 8,
+          "intervalMs": 900,
+          "delayMs": 0
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "wisp",
+          "count": 10,
+          "intervalMs": 750,
+          "delayMs": 0
+        },
+        {
+          "type": "fox",
+          "count": 4,
+          "intervalMs": 600,
+          "delayMs": 6000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "fox",
+          "count": 10,
+          "intervalMs": 500,
+          "delayMs": 0
+        },
+        {
+          "type": "wisp",
+          "count": 8,
+          "intervalMs": 700,
+          "delayMs": 2000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "husk",
+          "count": 4,
+          "intervalMs": 1800,
+          "delayMs": 0
+        },
+        {
+          "type": "wisp",
+          "count": 10,
+          "intervalMs": 600,
+          "delayMs": 1000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "moth",
+          "count": 8,
+          "intervalMs": 800,
+          "delayMs": 0
+        },
+        {
+          "type": "wisp",
+          "count": 8,
+          "intervalMs": 700,
+          "delayMs": 3000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "husk",
+          "count": 6,
+          "intervalMs": 1500,
+          "delayMs": 0
+        },
+        {
+          "type": "fox",
+          "count": 10,
+          "intervalMs": 450,
+          "delayMs": 4000
+        },
+        {
+          "type": "moth",
+          "count": 5,
+          "intervalMs": 900,
+          "delayMs": 8000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "wisp",
+          "count": 22,
+          "intervalMs": 400,
+          "delayMs": 0
+        },
+        {
+          "type": "husk",
+          "count": 5,
+          "intervalMs": 1500,
+          "delayMs": 3000
+        },
+        {
+          "type": "moth",
+          "count": 8,
+          "intervalMs": 700,
+          "delayMs": 6000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "fox",
+          "count": 20,
+          "intervalMs": 350,
+          "delayMs": 0
+        },
+        {
+          "type": "moth",
+          "count": 14,
+          "intervalMs": 600,
+          "delayMs": 2000
+        },
+        {
+          "type": "husk",
+          "count": 6,
+          "intervalMs": 1300,
+          "delayMs": 5000
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "type": "husk",
+          "count": 12,
+          "intervalMs": 1100,
+          "delayMs": 0
+        },
+        {
+          "type": "wisp",
+          "count": 24,
+          "intervalMs": 350,
+          "delayMs": 1000
+        },
+        {
+          "type": "moth",
+          "count": 14,
+          "intervalMs": 500,
+          "delayMs": 6000
+        },
+        {
+          "type": "fox",
+          "count": 12,
+          "intervalMs": 350,
+          "delayMs": 10000
+        }
+      ]
+    },
+    {
+      "boss": true,
+      "groups": [
+        {
+          "type": "boss",
+          "count": 1,
+          "intervalMs": 0,
+          "delayMs": 0
+        },
+        {
+          "type": "husk",
+          "count": 10,
+          "intervalMs": 1600,
+          "delayMs": 2000
+        },
+        {
+          "type": "wisp",
+          "count": 22,
+          "intervalMs": 500,
+          "delayMs": 4000
+        },
+        {
+          "type": "moth",
+          "count": 14,
+          "intervalMs": 700,
+          "delayMs": 8000
+        }
+      ]
+    }
+  ],
+  "rating": {
+    "threeStarsMinLamp": 18,
+    "twoStarsMinLamp": 10,
+    "scorePerLamp": 100
+  }
+}

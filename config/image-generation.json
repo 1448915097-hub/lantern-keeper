@@ -1,0 +1,591 @@
+{
+  "_doc": "Project-defined asset job list (not a format any external tool reads). tools/pixel-art/build.js implements each job; prompt = the drawing function in tools/pixel-art/sprites.js. Sizes in px; display = source x2.",
+  "scale": 2,
+  "items": [
+    {
+      "id": "tower_lantern",
+      "category": "tower",
+      "description": "燈籠哨 Lv1–3（3 格）",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → towerLantern(level)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 24,
+      "sourceHeight": 28,
+      "displayWidth": 48,
+      "displayHeight": 56,
+      "frames": 3,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/towers/lantern.png",
+      "raw": [
+        "art/raw/tower_lantern_f0.png",
+        "art/raw/tower_lantern_f1.png",
+        "art/raw/tower_lantern_f2.png"
+      ],
+      "priority": 1,
+      "status": "done"
+    },
+    {
+      "id": "tower_firecracker",
+      "category": "tower",
+      "description": "鞭炮攤 Lv1–3",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → towerFirecracker(level)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 24,
+      "sourceHeight": 28,
+      "displayWidth": 48,
+      "displayHeight": 56,
+      "frames": 3,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/towers/firecracker.png",
+      "raw": [
+        "art/raw/tower_firecracker_f0.png",
+        "art/raw/tower_firecracker_f1.png",
+        "art/raw/tower_firecracker_f2.png"
+      ],
+      "priority": 1,
+      "status": "done"
+    },
+    {
+      "id": "tower_gong",
+      "category": "tower",
+      "description": "銅鑼台 Lv1–3",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → towerGong(level)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 24,
+      "sourceHeight": 28,
+      "displayWidth": 48,
+      "displayHeight": 56,
+      "frames": 3,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/towers/gong.png",
+      "raw": [
+        "art/raw/tower_gong_f0.png",
+        "art/raw/tower_gong_f1.png",
+        "art/raw/tower_gong_f2.png"
+      ],
+      "priority": 1,
+      "status": "done"
+    },
+    {
+      "id": "tower_sky",
+      "category": "tower",
+      "description": "天燈塔 Lv1–3",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → towerSky(level)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 24,
+      "sourceHeight": 28,
+      "displayWidth": 48,
+      "displayHeight": 56,
+      "frames": 3,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/towers/sky.png",
+      "raw": [
+        "art/raw/tower_sky_f0.png",
+        "art/raw/tower_sky_f1.png",
+        "art/raw/tower_sky_f2.png"
+      ],
+      "priority": 1,
+      "status": "done"
+    },
+    {
+      "id": "enemy_wisp",
+      "category": "enemy",
+      "description": "霧魅，2 格漂浮動畫",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → wisp(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 32,
+      "displayHeight": 32,
+      "frames": 2,
+      "transparent": true,
+      "direction": "faces right, flipX when moving left",
+      "output": "public/assets/enemies/wisp.png",
+      "raw": [
+        "art/raw/enemy_wisp_f0.png",
+        "art/raw/enemy_wisp_f1.png"
+      ],
+      "priority": 3,
+      "status": "done"
+    },
+    {
+      "id": "enemy_fox",
+      "category": "enemy",
+      "description": "狐火，2 格奔跑",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → fox(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 32,
+      "displayHeight": 32,
+      "frames": 2,
+      "transparent": true,
+      "direction": "faces right, flipX when moving left",
+      "output": "public/assets/enemies/fox.png",
+      "raw": [
+        "art/raw/enemy_fox_f0.png",
+        "art/raw/enemy_fox_f1.png"
+      ],
+      "priority": 3,
+      "status": "done"
+    },
+    {
+      "id": "enemy_husk",
+      "category": "enemy",
+      "description": "石甲傀，2 格踏步",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → husk(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 20,
+      "sourceHeight": 20,
+      "displayWidth": 40,
+      "displayHeight": 40,
+      "frames": 2,
+      "transparent": true,
+      "direction": "faces right, flipX when moving left",
+      "output": "public/assets/enemies/husk.png",
+      "raw": [
+        "art/raw/enemy_husk_f0.png",
+        "art/raw/enemy_husk_f1.png"
+      ],
+      "priority": 3,
+      "status": "done"
+    },
+    {
+      "id": "enemy_moth",
+      "category": "enemy",
+      "description": "夜蛾，2 格振翅",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → moth(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 32,
+      "displayHeight": 32,
+      "frames": 2,
+      "transparent": true,
+      "direction": "faces right, flipX when moving left",
+      "output": "public/assets/enemies/moth.png",
+      "raw": [
+        "art/raw/enemy_moth_f0.png",
+        "art/raw/enemy_moth_f1.png"
+      ],
+      "priority": 3,
+      "status": "done"
+    },
+    {
+      "id": "boss_serpent",
+      "category": "boss",
+      "description": "霧魘大蛇，2 格蜿蜒",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → boss(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 44,
+      "sourceHeight": 30,
+      "displayWidth": 88,
+      "displayHeight": 60,
+      "frames": 2,
+      "transparent": true,
+      "direction": "faces right, flipX when moving left",
+      "output": "public/assets/bosses/serpent.png",
+      "raw": [
+        "art/raw/boss_serpent_f0.png",
+        "art/raw/boss_serpent_f1.png"
+      ],
+      "priority": 6,
+      "status": "done"
+    },
+    {
+      "id": "lamp",
+      "category": "objective",
+      "description": "長明燈（防守目標），2 格火焰閃爍",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → lamp(frame)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 20,
+      "sourceHeight": 30,
+      "displayWidth": 40,
+      "displayHeight": 60,
+      "frames": 2,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/lamp.png",
+      "raw": [
+        "art/raw/lamp_f0.png",
+        "art/raw/lamp_f1.png"
+      ],
+      "priority": 2,
+      "status": "done"
+    },
+    {
+      "id": "proj_ember",
+      "category": "projectile",
+      "description": "燈籠哨火星",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → ember()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 8,
+      "sourceHeight": 8,
+      "displayWidth": 16,
+      "displayHeight": 16,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/projectiles/ember.png",
+      "raw": [
+        "art/raw/proj_ember.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "proj_cracker",
+      "category": "projectile",
+      "description": "鞭炮投射物",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → cracker()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 8,
+      "sourceHeight": 8,
+      "displayWidth": 16,
+      "displayHeight": 16,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/projectiles/cracker.png",
+      "raw": [
+        "art/raw/proj_cracker.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "proj_sky",
+      "category": "projectile",
+      "description": "天燈投射物",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → skyShot()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 10,
+      "sourceHeight": 12,
+      "displayWidth": 20,
+      "displayHeight": 24,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/sprites/projectiles/sky.png",
+      "raw": [
+        "art/raw/proj_sky.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "vfx_explosion",
+      "category": "vfx",
+      "description": "爆炸 6 格",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → explosionFrames()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 24,
+      "sourceHeight": 24,
+      "displayWidth": 48,
+      "displayHeight": 48,
+      "frames": 6,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/vfx/explosion.png",
+      "raw": [
+        "art/raw/vfx_explosion_f0.png",
+        "art/raw/vfx_explosion_f1.png",
+        "art/raw/vfx_explosion_f2.png",
+        "art/raw/vfx_explosion_f3.png",
+        "art/raw/vfx_explosion_f4.png",
+        "art/raw/vfx_explosion_f5.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "vfx_spark",
+      "category": "vfx",
+      "description": "命中火花 4 格",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → sparkFrames()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 4,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/vfx/spark.png",
+      "raw": [
+        "art/raw/vfx_spark_f0.png",
+        "art/raw/vfx_spark_f1.png",
+        "art/raw/vfx_spark_f2.png",
+        "art/raw/vfx_spark_f3.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "vfx_puff",
+      "category": "vfx",
+      "description": "霧散 / 建造煙塵 5 格",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → puffFrames()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 16,
+      "sourceHeight": 16,
+      "displayWidth": 32,
+      "displayHeight": 32,
+      "frames": 5,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/vfx/puff.png",
+      "raw": [
+        "art/raw/vfx_puff_f0.png",
+        "art/raw/vfx_puff_f1.png",
+        "art/raw/vfx_puff_f2.png",
+        "art/raw/vfx_puff_f3.png",
+        "art/raw/vfx_puff_f4.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "vfx_firework",
+      "category": "vfx",
+      "description": "煙火技能 7 格",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → fireworkFrames()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 40,
+      "sourceHeight": 40,
+      "displayWidth": 80,
+      "displayHeight": 80,
+      "frames": 7,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/vfx/firework.png",
+      "raw": [
+        "art/raw/vfx_firework_f0.png",
+        "art/raw/vfx_firework_f1.png",
+        "art/raw/vfx_firework_f2.png",
+        "art/raw/vfx_firework_f3.png",
+        "art/raw/vfx_firework_f4.png",
+        "art/raw/vfx_firework_f5.png",
+        "art/raw/vfx_firework_f6.png"
+      ],
+      "priority": 5,
+      "status": "done"
+    },
+    {
+      "id": "icon_coin",
+      "category": "ui",
+      "description": "香火錢圖示（古錢）",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → iconCoin()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/ui/coin.png",
+      "raw": [
+        "art/raw/icon_coin.png"
+      ],
+      "priority": 7,
+      "status": "done"
+    },
+    {
+      "id": "icon_lamp",
+      "category": "ui",
+      "description": "長明燈圖示",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → iconLamp()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/ui/lamp-icon.png",
+      "raw": [
+        "art/raw/icon_lamp.png"
+      ],
+      "priority": 7,
+      "status": "done"
+    },
+    {
+      "id": "icon_bell",
+      "category": "ui",
+      "description": "晨鐘圖示",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → iconBell()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/ui/bell.png",
+      "raw": [
+        "art/raw/icon_bell.png"
+      ],
+      "priority": 7,
+      "status": "done"
+    },
+    {
+      "id": "icon_firework",
+      "category": "ui",
+      "description": "煙火圖示",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → iconFirework()",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 1,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/ui/firework.png",
+      "raw": [
+        "art/raw/icon_firework.png"
+      ],
+      "priority": 7,
+      "status": "done"
+    },
+    {
+      "id": "icon_star",
+      "category": "ui",
+      "description": "星星（實心／空心）",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → iconStar(filled)",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 12,
+      "sourceHeight": 12,
+      "displayWidth": 24,
+      "displayHeight": 24,
+      "frames": 2,
+      "transparent": true,
+      "direction": "n/a",
+      "output": "public/assets/ui/star.png",
+      "raw": [
+        "art/raw/icon_star_f0.png",
+        "art/raw/icon_star_f1.png"
+      ],
+      "priority": 7,
+      "status": "done"
+    },
+    {
+      "id": "bg_map",
+      "category": "background",
+      "description": "舊城夜市地圖背景（含路徑、廟、裝飾）",
+      "generator": "tools/pixel-art (procedural)",
+      "prompt": "sprites.js → background() in build.js",
+      "references": [
+        "references/concept.png",
+        "ART_BIBLE.md"
+      ],
+      "sourceWidth": 480,
+      "sourceHeight": 288,
+      "displayWidth": 960,
+      "displayHeight": 576,
+      "frames": 1,
+      "transparent": false,
+      "direction": "n/a",
+      "output": "public/assets/backgrounds/map.png",
+      "raw": [
+        "art/raw/map_old_town.png"
+      ],
+      "priority": 4,
+      "status": "done"
+    }
+  ]
+}

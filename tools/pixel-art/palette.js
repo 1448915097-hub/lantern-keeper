@@ -1,0 +1,22 @@
+// Official palette from ART_BIBLE.md §3. Warm = player side, cool = enemy side.
+export const P = {
+  outline: '#0a0b14',
+  night0: '#0d1021', night1: '#161b33', night2: '#222a4a',
+  grass0: '#141f1c', grass1: '#1a2a25', grass2: '#22362e', grass3: '#2c4638',
+  path0: '#3e322d', path1: '#56463e', path2: '#6a574b', path3: '#806a5a',
+  brick0: '#4a1f22', brick1: '#6b2e2e', brick2: '#8a3b34',
+  wood0: '#3a241c', wood1: '#5a3828', wood2: '#7a5036', wood3: '#9a6a48',
+  stone0: '#3a3f4d', stone1: '#555b6b', stone2: '#737a8c', stone3: '#959cad',
+  red0: '#7a1d22', red1: '#b8322f', red2: '#e04a3a', red3: '#ff7a5a',
+  gold0: '#8a6420', gold1: '#c99a2e', gold2: '#f2c14e', gold3: '#ffe49a',
+  light0: '#ff8a3d', light1: '#ffb347', light2: '#ffd36b', light3: '#fff3c4',
+  bronze0: '#6b4a1c', bronze1: '#a8742a', bronze2: '#d6a447', bronze3: '#f5d58a',
+  bamboo0: '#4f5a22', bamboo1: '#7a8a34', bamboo2: '#a7b84e',
+  paper: '#f5ead1', paper2: '#e3cfa3',
+  mist0: '#3d4677', mist1: '#6a78a8', mist2: '#8d9cc7', mist3: '#b9c6e8', mist4: '#e6eeff',
+  cyan0: '#1b7fa6', cyan1: '#2fb6d9', cyan2: '#63e6ff', cyan3: '#c4f7ff',
+  purple0: '#3f2a6b', purple1: '#6a4aa3', purple2: '#8f6cc9', purple3: '#c9a8ff',
+  serp0: '#1e2150', serp1: '#3b3f78', serp2: '#5a5fb0', serp3: '#9aa3e8',
+  eye: '#ffe066', eyeRed: '#ff4d6d',
+  leaf0: '#12261d', leaf1: '#1d3a2a', leaf2: '#2a5239',
+};

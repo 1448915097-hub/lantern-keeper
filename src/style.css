@@ -1,0 +1,40 @@
+:root {
+  --bg: #0b0e1c;
+  --panel: #141a33;
+  --ink: #f5ead1;
+  --muted: #a9a3c0;
+  --gold: #f2c14e;
+  --red: #e04a3a;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body {
+  font-family: "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", system-ui, sans-serif;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 80% 10%, rgba(242, 193, 78, 0.10), transparent 55%),
+    radial-gradient(ellipse at 10% 90%, rgba(99, 230, 255, 0.06), transparent 50%),
+    var(--bg);
+}
+.page { max-width: 1240px; margin: 0 auto; padding: 20px 16px 40px; }
+.intro { margin-bottom: 14px; }
+.eyebrow { color: var(--gold); letter-spacing: 0.18em; font-size: 12px; margin: 0 0 6px; }
+h1 { margin: 0; font-size: 34px; letter-spacing: 0.08em; }
+h1 span { font-size: 16px; color: var(--muted); letter-spacing: 0.1em; margin-left: 8px; }
+.lead { color: var(--muted); margin: 8px 0 0; max-width: 760px; line-height: 1.6; }
+#game {
+  width: 100%;
+  aspect-ratio: 1200 / 640;
+  border: 1px solid rgba(242, 193, 78, 0.35);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  background: #05060d;
+}
+#game canvas { display: block; image-rendering: pixelated; }
+.help { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-top: 16px; }
+.help > div { background: var(--panel); border: 1px solid rgba(242, 193, 78, 0.2); padding: 12px 16px; }
+.help h2 { font-size: 15px; color: var(--gold); margin: 0 0 6px; }
+.help ul { margin: 0; padding-left: 18px; line-height: 1.8; color: var(--muted); font-size: 14px; }
+kbd {
+  display: inline-block; min-width: 20px; padding: 0 5px; border: 1px solid #4a4f72; border-bottom-width: 2px;
+  background: #1d2240; color: var(--ink); font-family: inherit; font-size: 12px; text-align: center;
+}
